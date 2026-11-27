@@ -1,0 +1,9 @@
+# Colab normally provides a compatible PyTorch build with CUDA.
+# Do not blindly reinstall torch in a working Colab runtime.
+monai
+nibabel
+pydicom
+scikit-learn
+matplotlib
+pandas
+tqdm
